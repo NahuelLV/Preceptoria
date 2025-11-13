@@ -73,6 +73,78 @@ const students = [
     ],
     notas: { Matemáticas: 7.0, Español: 7.5, Ciencias: 8.0, Historia: 8.5 },
     materiasAnterioresPendientes: []
+  },
+  {
+    nombre: "Lucía",
+    apellido: "Pereyra",
+    dni: "99887766",
+    curso: "1° 1ra",
+    turno: "Mañana",
+    especialidad: "CB", // 1° año -> CB
+    responsables: [
+      { nombre: "Ricardo", apellido: "Pereyra", parentesco: "Padre", telefono: "1111223344", dni: "35445566", email: "ricardo.pereyra@example.com" },
+      { nombre: "Andrea", apellido: "Díaz", parentesco: "Madre", telefono: "1155667788", dni: "36778899", email: "andrea.diaz@example.com" }
+    ],
+    notas: { Matemáticas: 9.5, Español: 9.8, Ciencias: 9.0, Historia: 8.5 },
+    materiasAnterioresPendientes: []
+  },
+  {
+    nombre: "Martín",
+    apellido: "Gómez",
+    dni: "11223344",
+    curso: "2° 3ra",
+    turno: "Tarde",
+    especialidad: "CB", // 2° año -> CB
+    responsables: [
+      { nombre: "Carolina", apellido: "Gómez", parentesco: "Madre", telefono: "1133445566", dni: "32112233", email: "carolina.gomez@example.com" }
+    ],
+    notas: { Matemáticas: 6.5, Español: 7.0, Ciencias: 7.2, Historia: 6.5 },
+    materiasAnterioresPendientes: [
+      { materia: "Educación Artística", anio: "1° año" }
+    ]
+  },
+  {
+    nombre: "Elena",
+    apellido: "Sosa",
+    dni: "66778899",
+    curso: "4° 1ra",
+    turno: "Mañana",
+    especialidad: "COMP", // 4° año -> COMP o AUT
+    responsables: [
+      { nombre: "Federico", apellido: "Sosa", parentesco: "Padre", telefono: "1177889900", dni: "28990011", email: "federico.sosa@example.com" },
+      { nombre: "Viviana", apellido: "Castro", parentesco: "Madre", telefono: "1100112233", dni: "27889900", email: "viviana.castro@example.com" }
+    ],
+    notas: { Matemáticas: 7.8, Español: 8.2, Ciencias: 8.5, Historia: 8.0 },
+    materiasAnterioresPendientes: []
+  },
+  {
+    nombre: "Diego",
+    apellido: "Vargas",
+    dni: "22334455",
+    curso: "6° 1ra",
+    turno: "Tarde",
+    especialidad: "AUT", // 6° año -> COMP o AUT
+    responsables: [
+      { nombre: "Esteban", apellido: "Vargas", parentesco: "Padre", telefono: "1144556677", dni: "26554433", email: "esteban.vargas@example.com" }
+    ],
+    notas: { Matemáticas: 7.0, Español: 6.5, Ciencias: 5.8, Historia: 6.2 },
+    materiasAnterioresPendientes: [
+      { materia: "Tecnología de la Información", anio: "4° año" },
+      { materia: "Mecánica Aplicada", anio: "5° año" }
+    ]
+  },
+  {
+    nombre: "Paula",
+    apellido: "Juárez",
+    dni: "77889900",
+    curso: "3° 1ra",
+    turno: "Mañana",
+    especialidad: "COMP", // 3° año -> COMP o AUT
+    responsables: [
+      { nombre: "Gustavo", apellido: "Juárez", parentesco: "Padre", telefono: "1199001122", dni: "34009988", email: "gustavo.juarez@example.com" }
+    ],
+    notas: { Matemáticas: 8.0, Español: 7.5, Ciencias: 7.8, Historia: 7.0 },
+    materiasAnterioresPendientes: []
   }
 ];
 
